@@ -1,27 +1,59 @@
-import { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { useEffect, useRef, useState } from "react";
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+} from "motion/react";
 
 export default function Reveal({
   as = "div",
   children,
   className,
   delay = 0,
-  y = 28,
+  y = 56,
   hover = false,
   ...rest
 }) {
   const reduce = useReducedMotion();
+  const ref = useRef(null);
   const [forceVisible, setForceVisible] = useState(false);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start 94%", "start 62%"],
+  });
+  const opacity = useTransform(scrollYProgress, [0, 1], [0, 1]);
+  const translateY = useTransform(scrollYProgress, [0, 1], [y, 0]);
   const Tag = motion[as] || motion.div;
+  const Plain = as;
 
   useEffect(() => {
     if (reduce) return undefined;
-    const timer = window.setTimeout(() => setForceVisible(true), 1600);
-    return () => window.clearTimeout(timer);
+    const node = ref.current;
+    if (!node || !("IntersectionObserver" in window)) {
+      setForceVisible(true);
+      return undefined;
+    }
+
+    let timer;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          timer = window.setTimeout(() => setForceVisible(true), 700);
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.2, rootMargin: "0px 0px -8% 0px" }
+    );
+    observer.observe(node);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timer);
+    };
   }, [reduce]);
 
   if (reduce) {
-    const Plain = as;
     return (
       <Plain className={className} {...rest}>
         {children}
@@ -31,13 +63,11 @@ export default function Reveal({
 
   return (
     <Tag
+      ref={ref}
       className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      animate={forceVisible ? { opacity: 1, y: 0 } : undefined}
-      viewport={{ once: true, amount: 0.18, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] }}
-      whileHover={hover ? { y: -6, transition: { duration: 0.18 } } : undefined}
+      style={forceVisible ? { opacity: 1, y: 0 } : { opacity, y: translateY }}
+      transition={{ duration: 0.35, delay }}
+      whileHover={hover ? { y: -8, transition: { duration: 0.18 } } : undefined}
       {...rest}
     >
       {children}

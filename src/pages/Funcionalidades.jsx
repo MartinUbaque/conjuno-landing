@@ -49,11 +49,11 @@ export default function Funcionalidades() {
               <Reveal className="ui-card">
                 <motion.div
                   className="phone"
-                  animate={reduce ? undefined : { y: [0, -10, 0] }}
+                  animate={reduce ? undefined : { y: [0, -20, 0] }}
                   transition={
                     reduce
                       ? undefined
-                      : { duration: 5.4, repeat: Infinity, ease: "easeInOut" }
+                      : { duration: 3.8, repeat: Infinity, ease: "easeInOut" }
                   }
                 >
                   <img src={item.image} alt={item.imageAlt} />

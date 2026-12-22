@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import { Link } from "react-router-dom";
 import DemoClose from "../components/DemoClose.jsx";
+import HowWalkthrough from "../components/HowWalkthrough.jsx";
 import Reveal from "../components/Reveal.jsx";
 import { homeModules, WHATSAPP } from "../content.js";
 
@@ -45,11 +46,13 @@ const audience = [
   },
 ];
 
+const rise = {
+  hidden: { opacity: 0, y: 48 },
+  show: { opacity: 1, y: 0 },
+};
+
 export default function Home() {
   const reduce = useReducedMotion();
-  const enter = reduce
-    ? {}
-    : { initial: { opacity: 0, y: 28 }, animate: { opacity: 1, y: 0 } };
 
   return (
     <main id="contenido">
@@ -59,20 +62,30 @@ export default function Home() {
           <span />
           <span />
           <span />
+          <b />
+          <b />
           <i />
         </div>
         <div className="wrap hero-grid">
-          <div className="hero-copy">
+          <motion.div
+            className="hero-copy"
+            initial={reduce ? false : "hidden"}
+            animate="show"
+            variants={{
+              hidden: {},
+              show: { transition: { staggerChildren: 0.12, delayChildren: 0.08 } },
+            }}
+          >
             <motion.p
               className="eyebrow"
-              {...enter}
-              transition={{ duration: 0.5, delay: 0.04 }}
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
               Para conjuntos residenciales
             </motion.p>
             <motion.h1
-              {...enter}
-              transition={{ duration: 0.55, delay: 0.12 }}
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
             >
               Tu conjunto,
               <br />
@@ -80,17 +93,25 @@ export default function Home() {
             </motion.h1>
             <motion.p
               className="lede"
-              {...enter}
-              transition={{ duration: 0.55, delay: 0.2 }}
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
               Conjuno reúne la administración y el día a día de la comunidad:
               trámites, reservas, visitas, avisos y los módulos que el equipo
               habilita para cada conjunto.
             </motion.p>
+            <motion.p
+              className="lede lede-follow"
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            >
+              Conjuno facilita el trabajo de los administradores, porteros y
+              personas de servicio.
+            </motion.p>
             <motion.div
               className="hero-actions"
-              {...enter}
-              transition={{ duration: 0.5, delay: 0.28 }}
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             >
               <a
                 className="btn btn-light"
@@ -106,34 +127,41 @@ export default function Home() {
             </motion.div>
             <motion.p
               className="hero-note"
-              {...enter}
-              transition={{ duration: 0.5, delay: 0.36 }}
+              variants={reduce ? undefined : rise}
+              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             >
               El alta del conjunto la hace Conjuno. WhatsApp +57 318 237 8772.
             </motion.p>
-          </div>
+          </motion.div>
           <div className="hero-stage" aria-hidden="true">
             <motion.div
               className="phone back"
-              initial={reduce ? false : { opacity: 0, y: 32, rotate: 4 }}
+              initial={reduce ? false : { opacity: 0, y: 72, rotate: 10, scale: 0.92 }}
               animate={
                 reduce
-                  ? { opacity: 0.96, rotate: 4 }
+                  ? { opacity: 0.96, rotate: 4, y: 0, scale: 1 }
                   : {
                       opacity: 0.96,
-                      rotate: 4,
-                      y: [18, -14, 18],
+                      rotate: [4, 6, 4],
+                      y: [0, -26, 0],
+                      scale: 1,
                     }
               }
               transition={
                 reduce
                   ? { duration: 0 }
                   : {
-                      opacity: { duration: 0.6, delay: 0.22 },
-                      rotate: { duration: 0.6, delay: 0.22 },
+                      opacity: { duration: 0.7, delay: 0.28 },
+                      scale: { duration: 0.7, delay: 0.28 },
+                      rotate: {
+                        duration: 6.4,
+                        delay: 0.9,
+                        repeat: Infinity,
+                        ease: "easeInOut",
+                      },
                       y: {
-                        duration: 5.2,
-                        delay: 0.7,
+                        duration: 5.6,
+                        delay: 0.9,
                         repeat: Infinity,
                         ease: "easeInOut",
                       },
@@ -144,20 +172,21 @@ export default function Home() {
             </motion.div>
             <motion.div
               className="phone front"
-              initial={reduce ? false : { opacity: 0, y: 36 }}
+              initial={reduce ? false : { opacity: 0, y: 84, scale: 0.9 }}
               animate={
                 reduce
-                  ? { opacity: 1, y: 0 }
-                  : { opacity: 1, y: [0, -18, 0] }
+                  ? { opacity: 1, y: 0, scale: 1 }
+                  : { opacity: 1, y: [0, -28, 0], scale: 1 }
               }
               transition={
                 reduce
                   ? { duration: 0 }
                   : {
-                      opacity: { duration: 0.6, delay: 0.16 },
+                      opacity: { duration: 0.7, delay: 0.18 },
+                      scale: { duration: 0.7, delay: 0.18 },
                       y: {
-                        duration: 4.4,
-                        delay: 0.55,
+                        duration: 4.2,
+                        delay: 0.85,
                         repeat: Infinity,
                         ease: "easeInOut",
                       },
@@ -170,55 +199,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="block" id="como">
-        <div className="wrap how">
-          <div>
-            <Reveal>
-              <p className="kicker">Cómo funciona</p>
-              <h2 className="display">
-                El conjunto pide una demo. Conjuno hace el alta.
-              </h2>
-              <p className="lead">
-                No hay un registro abierto. El equipo Conjuno incorpora la
-                comunidad, habilita los módulos acordados y deja lista la
-                administración.
-              </p>
-            </Reveal>
-            <div className="steps">
-              {steps.map((step, index) => (
-                <Reveal
-                  as="article"
-                  className="step"
-                  key={step.n}
-                  delay={index * 0.08}
-                  hover
-                >
-                  <div className="n">{step.n}</div>
-                  <div>
-                    <h3>{step.title}</h3>
-                    <p>{step.body}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-          <Reveal className="how-ui">
-            <motion.div
-              className="phone"
-              animate={reduce ? undefined : { y: [0, -12, 0] }}
-              transition={
-                reduce
-                  ? undefined
-                  : { duration: 5, repeat: Infinity, ease: "easeInOut" }
-              }
-            >
-              <img
-                src="/assets/screens/inicio-admin.png"
-                alt="Inicio de administración"
-              />
-            </motion.div>
-          </Reveal>
-        </div>
+      <section className="block how-block" id="como">
+        <HowWalkthrough steps={steps} />
       </section>
 
       <section className="block alt" id="modulos">
