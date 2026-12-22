@@ -303,28 +303,14 @@ h2.display {
   max-width: 36em;
 }
 
-.how-block { padding-top: 0; padding-bottom: 0; }
-.how-track { height: 280vh; }
-.how-track.is-static { height: auto; }
-.how-pin {
-  position: sticky;
-  top: 80px;
-  min-height: calc(100vh - 80px);
-  padding: 48px 0;
-}
-.how-track.is-static .how-pin {
-  position: relative;
-  top: auto;
-  min-height: 0;
-  padding: 88px 0;
-}
+.how-block { padding-top: 88px; padding-bottom: 88px; }
 .how {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
   gap: 56px;
   align-items: center;
 }
-.steps { display: grid; gap: 12px; margin-top: 28px; }
+.steps { display: grid; gap: 12px; margin-top: 28px; padding: 0; list-style: none; }
 .step {
   display: grid;
   grid-template-columns: 48px 1fr;
@@ -337,16 +323,7 @@ h2.display {
   color: inherit;
   font: inherit;
   text-align: left;
-  cursor: pointer;
-  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, background-color 180ms ease;
 }
-.step:hover,
-.step.is-active {
-  transform: translateY(-4px);
-  border-color: var(--brand);
-  box-shadow: 0 14px 28px rgba(8, 75, 85, 0.1);
-}
-.step.is-active { background: var(--tint); }
 .step .n {
   color: var(--brand);
   font-weight: 700;
@@ -527,13 +504,6 @@ footer.site {
   .how,
   .feature-grid,
   .close-panel { grid-template-columns: 1fr; }
-  .how-track { height: auto; }
-  .how-pin {
-    position: relative;
-    top: auto;
-    min-height: 0;
-    padding: 48px 0;
-  }
   .hero h1 { font-size: 36px; line-height: 42px; }
   .hero .lede { font-size: 16px; line-height: 24px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
@@ -604,16 +574,8 @@ footer.site {
   }
   .module-card:hover,
   .audience-card:hover,
-  .step:hover,
-  .step.is-active,
   .btn:hover,
   .module-index a:hover {
     transform: none;
-  }
-  .how-track { height: auto; }
-  .how-pin {
-    position: relative;
-    top: auto;
-    min-height: 0;
   }
 }

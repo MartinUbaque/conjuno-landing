@@ -8,13 +8,13 @@ import { homeModules, WHATSAPP } from "../content.js";
 const steps = [
   {
     n: "01",
-    title: "Solicitar demo",
-    body: "El conjunto escribe por WhatsApp al +57 318 237 8772.",
+    title: "Agenda una demo",
+    body: "Escríbenos por WhatsApp al +57 318 237 8772.",
   },
   {
     n: "02",
-    title: "Conjuno incorpora el conjunto",
-    body: "Se registra la comunidad y se habilitan los servicios de ese conjunto.",
+    title: "Conjuno incorpora tu conjunto",
+    body: "Registramos la comunidad y habilitamos los servicios acordados.",
   },
   {
     n: "03",
@@ -119,7 +119,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Solicitar demo
+                Agenda una demo
               </a>
               <a className="btn btn-ghost" href="#como">
                 Ver cómo funciona
@@ -134,67 +134,12 @@ export default function Home() {
             </motion.p>
           </motion.div>
           <div className="hero-stage" aria-hidden="true">
-            <motion.div
-              className="phone back"
-              initial={reduce ? false : { opacity: 0, y: 72, rotate: 10, scale: 0.92 }}
-              animate={
-                reduce
-                  ? { opacity: 0.96, rotate: 4, y: 0, scale: 1 }
-                  : {
-                      opacity: 0.96,
-                      rotate: [4, 6, 4],
-                      y: [0, -26, 0],
-                      scale: 1,
-                    }
-              }
-              transition={
-                reduce
-                  ? { duration: 0 }
-                  : {
-                      opacity: { duration: 0.7, delay: 0.28 },
-                      scale: { duration: 0.7, delay: 0.28 },
-                      rotate: {
-                        duration: 6.4,
-                        delay: 0.9,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                      y: {
-                        duration: 5.6,
-                        delay: 0.9,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                    }
-              }
-            >
+            <div className="phone back">
               <img src="/assets/screens/inicio-admin.png" alt="" />
-            </motion.div>
-            <motion.div
-              className="phone front"
-              initial={reduce ? false : { opacity: 0, y: 84, scale: 0.9 }}
-              animate={
-                reduce
-                  ? { opacity: 1, y: 0, scale: 1 }
-                  : { opacity: 1, y: [0, -28, 0], scale: 1 }
-              }
-              transition={
-                reduce
-                  ? { duration: 0 }
-                  : {
-                      opacity: { duration: 0.7, delay: 0.18 },
-                      scale: { duration: 0.7, delay: 0.18 },
-                      y: {
-                        duration: 4.2,
-                        delay: 0.85,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                    }
-              }
-            >
+            </div>
+            <div className="phone front">
               <img src="/assets/screens/inicio-residente.png" alt="" />
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>

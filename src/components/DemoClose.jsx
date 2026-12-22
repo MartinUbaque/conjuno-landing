@@ -6,7 +6,7 @@ export default function DemoClose() {
     <section className="close" id="demo">
       <Reveal className="wrap close-panel">
         <div>
-          <h2>Solicita una demo para tu conjunto</h2>
+          <h2>Agenda una demo para tu conjunto</h2>
           <p>
             Conversemos por WhatsApp. El equipo Conjuno atiende la incorporación;
             no hay un registro abierto.
@@ -20,7 +20,7 @@ export default function DemoClose() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Solicitar demo
+            Agenda una demo
           </a>
         </div>
       </Reveal>

@@ -34,7 +34,7 @@ export default function SiteHeader() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Solicitar demo
+            Agenda una demo
           </a>
         </nav>
       </div>

@@ -1,11 +1,8 @@
-import { motion, useReducedMotion } from "motion/react";
 import DemoClose from "../components/DemoClose.jsx";
 import Reveal from "../components/Reveal.jsx";
 import { modules } from "../content.js";
 
 export default function Funcionalidades() {
-  const reduce = useReducedMotion();
-
   return (
     <main id="contenido">
       <section className="page-hero" id="hero">
@@ -47,17 +44,9 @@ export default function Funcionalidades() {
                 </ul>
               </Reveal>
               <Reveal className="ui-card">
-                <motion.div
-                  className="phone"
-                  animate={reduce ? undefined : { y: [0, -20, 0] }}
-                  transition={
-                    reduce
-                      ? undefined
-                      : { duration: 3.8, repeat: Infinity, ease: "easeInOut" }
-                  }
-                >
+                <div className="phone">
                   <img src={item.image} alt={item.imageAlt} />
-                </motion.div>
+                </div>
               </Reveal>
             </div>
           </section>
