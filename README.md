@@ -19,3 +19,5 @@ También puedes abrir `index.html` en el navegador.
 ## Diseño
 
 La composición sigue los mockups aprobados en `conjuno-docs` (`design/mockups/landing/`, merge `24f87d5`). Marca: lockup horizontal real, Inter, petróleo `#0F666B` / `#084B55`.
+
+La página de inicio deja un recorrido corto y unos módulos. El listado completo está en [funcionalidades.html](funcionalidades.html). El movimiento respeta `prefers-reduced-motion`.

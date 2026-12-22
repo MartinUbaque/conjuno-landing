@@ -104,7 +104,9 @@ header.site {
   font-size: 14px;
   font-weight: 500;
 }
-.nav-links a:not(.btn):hover { color: var(--brand); }
+.nav-links a:not(.btn) { transition: color 180ms ease; }
+.nav-links a:not(.btn):hover,
+.nav-links a[aria-current="page"] { color: var(--brand); }
 
 .btn {
   display: inline-flex;
@@ -118,6 +120,7 @@ header.site {
   font-weight: 600;
   text-decoration: none;
   border: 1px solid transparent;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 .btn-primary { background: var(--brand); color: #fff; }
 .btn-primary:hover { background: var(--brand-dark); }
@@ -236,6 +239,38 @@ header.site {
   z-index: 2;
 }
 
+.page-hero {
+  background: var(--card);
+  padding: 64px 0 40px;
+  border-bottom: 1px solid var(--border);
+}
+.page-hero h1.display { max-width: 16em; }
+.module-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+.module-index a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--secondary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--base);
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+.module-index a:hover {
+  color: var(--brand-dark);
+  border-color: var(--brand);
+  background: var(--tint);
+}
+
 section.block { padding: 88px 0; }
 section.alt { background: var(--card); }
 .kicker {
@@ -276,6 +311,12 @@ h2.display {
   border: 1px solid var(--border);
   border-radius: 16px;
   background: var(--card);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.step:hover {
+  transform: translateY(-2px);
+  border-color: #c5d5d6;
+  box-shadow: 0 10px 24px rgba(8, 75, 85, 0.07);
 }
 .step .n {
   color: var(--brand);
@@ -306,6 +347,37 @@ h2.display {
 .trio .n { color: var(--brand); font-weight: 700; font-size: 13px; }
 .trio h3 { margin: 10px 0 8px; font-size: 20px; line-height: 26px; }
 .trio p { margin: 0; color: var(--secondary); font-size: 15px; line-height: 22px; }
+
+.module-preview {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 48px;
+}
+.module-card {
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--base);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.module-card h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 26px;
+}
+.module-card p:last-child {
+  margin: 0;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 22px;
+}
+.module-card:hover {
+  transform: translateY(-3px);
+  border-color: #c5d5d6;
+  box-shadow: 0 12px 28px rgba(8, 75, 85, 0.08);
+}
+.all-link { margin: 36px 0 0; }
 
 .feature { padding: 88px 0; }
 .feature-grid {
@@ -426,6 +498,10 @@ footer.site {
   .feature h2,
   .close-panel h2 { font-size: 26px; line-height: 32px; }
   .trio { grid-template-columns: 1fr; gap: 20px; }
+  .module-preview { grid-template-columns: 1fr; }
+  .page-hero { padding: 40px 0 28px; }
+  .nav-links a:not(.btn):not([href="funcionalidades.html"]) { display: none; }
+  .nav-links a[href="funcionalidades.html"] { display: inline; }
   .how-ui,
   .ui-card { min-height: 460px; padding-top: 24px; }
   .how-ui .phone,
@@ -441,4 +517,96 @@ footer.site {
 
 @media (max-width: 380px) {
   .nav img.lockup { height: 30px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * {
+    opacity: 0;
+    transform: translateY(12px);
+    animation: rise-in 520ms ease forwards;
+  }
+  .hero-copy .eyebrow { animation-delay: 40ms; }
+  .hero-copy h1 { animation-delay: 120ms; }
+  .hero-copy .lede { animation-delay: 200ms; }
+  .hero-copy .hero-actions { animation-delay: 280ms; }
+  .hero-copy .hero-note { animation-delay: 340ms; }
+  .hero-stage .phone.front {
+    animation: phone-in 640ms ease 180ms both, phone-float 7s ease-in-out 1s infinite;
+  }
+  .hero-stage .phone.back {
+    animation: phone-in-back 700ms ease 260ms both, phone-float-back 8s ease-in-out 1.2s infinite;
+  }
+  .hero-rings span {
+    animation: ring-breathe 8s ease-in-out infinite;
+  }
+  .hero-rings span:nth-child(2) { animation-delay: 0.6s; }
+  .hero-rings span:nth-child(3) { animation-delay: 1.2s; }
+  .hero-rings span:nth-child(4) { animation-delay: 1.8s; }
+  .hero-rings i { animation: dot-pulse 2.8s ease-in-out infinite; }
+  .how-ui .phone,
+  .ui-card .phone {
+    transition: transform 220ms ease;
+  }
+  .how-ui:hover .phone,
+  .ui-card:hover .phone {
+    transform: translateY(-6px);
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 420ms ease, transform 420ms ease;
+  }
+  .js .reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+  .js .steps .reveal:nth-child(2) { transition-delay: 60ms; }
+  .js .steps .reveal:nth-child(3) { transition-delay: 120ms; }
+  .js .steps .reveal:nth-child(4) { transition-delay: 180ms; }
+}
+
+@keyframes rise-in {
+  to { opacity: 1; transform: none; }
+}
+@keyframes phone-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes phone-in-back {
+  from { opacity: 0; transform: rotate(4deg) translateY(18px); }
+  to { opacity: 0.96; transform: rotate(4deg); }
+}
+@keyframes phone-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes phone-float-back {
+  0%, 100% { transform: rotate(4deg) translateY(0); }
+  50% { transform: rotate(4deg) translateY(-6px); }
+}
+@keyframes ring-breathe {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.015); }
+}
+@keyframes dot-pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  50% { transform: translate(-50%, -50%) scale(1.25); opacity: 0.75; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .hero-copy > *,
+  .js .reveal,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero-stage .phone.back { transform: rotate(4deg); }
 }

@@ -18,8 +18,8 @@
       </a>
       <nav class="nav-links" aria-label="Secciones">
         <a href="#como">Cómo funciona</a>
-        <a href="#inicio">Producto</a>
         <a href="#modulos">Módulos</a>
+        <a href="funcionalidades.html">Funcionalidades</a>
         <a class="btn btn-primary" href="https://wa.me/573182378772" target="_blank" rel="noopener noreferrer">Solicitar demo</a>
       </nav>
     </div>
@@ -29,7 +29,7 @@
     <section class="hero" id="hero">
       <div class="hero-rings" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-copy">
           <p class="eyebrow">Para conjuntos residenciales</p>
           <h1>Tu conjunto,<br /><em>en un solo lugar.</em></h1>
           <p class="lede">Conjuno reúne la administración y el día a día de la comunidad: trámites, reservas, visitas, avisos y los módulos que el equipo habilita para cada conjunto.</p>
@@ -48,33 +48,33 @@
 
     <section class="block" id="como">
       <div class="wrap how">
-        <div>
+        <div class="reveal">
           <p class="kicker">Cómo funciona</p>
           <h2 class="display">El conjunto pide una demo. Conjuno hace el alta.</h2>
           <p class="lead">No hay un registro abierto. El equipo Conjuno incorpora la comunidad, habilita los módulos acordados y deja lista la administración.</p>
           <div class="steps">
-            <article class="step">
+            <article class="step reveal">
               <div class="n">01</div>
               <div>
                 <h3>Solicitar demo</h3>
                 <p>El conjunto escribe por WhatsApp al +57 318 237 8772.</p>
               </div>
             </article>
-            <article class="step">
+            <article class="step reveal">
               <div class="n">02</div>
               <div>
                 <h3>Conjuno incorpora el conjunto</h3>
                 <p>Se registra la comunidad y se habilitan los servicios de ese conjunto.</p>
               </div>
             </article>
-            <article class="step">
+            <article class="step reveal">
               <div class="n">03</div>
               <div>
                 <h3>La administración opera</h3>
                 <p>Vincula unidades y residentes, y atiende lo pendiente del conjunto.</p>
               </div>
             </article>
-            <article class="step">
+            <article class="step reveal">
               <div class="n">04</div>
               <div>
                 <h3>Residentes usan los servicios</h3>
@@ -83,7 +83,7 @@
             </article>
           </div>
         </div>
-        <div class="how-ui">
+        <div class="how-ui reveal">
           <div class="phone"><img src="assets/screens/inicio-admin.png" alt="Inicio de administración" /></div>
         </div>
       </div>
@@ -91,191 +91,59 @@
 
     <section class="block alt" id="modulos">
       <div class="wrap">
-        <p class="kicker">Producto</p>
-        <h2 class="display">Lo que el conjunto puede usar</h2>
-        <p class="lead">Residentes y administración comparten Conjuno, con información y acciones distintas. Cada módulo lo habilita el equipo Conjuno.</p>
+        <div class="reveal">
+          <p class="kicker">Producto</p>
+          <h2 class="display">Lo que el conjunto puede usar</h2>
+          <p class="lead">Residentes y administración comparten Conjuno, con información y acciones distintas. Cada módulo lo habilita el equipo Conjuno.</p>
+        </div>
         <div class="trio">
-          <article>
+          <article class="reveal">
             <div class="n">01</div>
             <h3>Administración</h3>
             <p>Atiende PQRS, reservas, visitas, correspondencia, cartera, documentos, anuncios y mudanzas del conjunto.</p>
           </article>
-          <article>
+          <article class="reveal">
             <div class="n">02</div>
             <h3>Residentes</h3>
             <p>Crean solicitudes, reservan espacios, autorizan visitas, consultan avisos y pagan la cuota de su unidad.</p>
           </article>
-          <article>
+          <article class="reveal">
             <div class="n">03</div>
             <h3>Un conjunto, un contexto</h3>
             <p>Los datos viven en el conjunto. Una persona puede tener más de un vínculo, sin mezclar comunidades.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="feature" id="inicio">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Inicio</p>
-          <h2>Lo urgente del conjunto, primero</h2>
-          <p>Inicio es un feed de tarjetas. Muestra lo importante del día: una reserva próxima, un pago y los avisos de la comunidad.</p>
-          <ul>
-            <li>La reserva muestra la imagen del espacio</li>
-            <li>Documentos, circulares y anuncios llevan extracto y ficha de archivo</li>
-            <li>Tocar una tarjeta abre el módulo que ya existe</li>
-          </ul>
+        <div class="module-preview">
+          <article class="module-card reveal">
+            <p class="kicker">Inicio</p>
+            <h3>Lo urgente del conjunto, primero</h3>
+            <p>Inicio es un feed de tarjetas. Muestra lo importante del día: una reserva próxima, un pago y los avisos de la comunidad.</p>
+          </article>
+          <article class="module-card reveal">
+            <p class="kicker">PQRS</p>
+            <h3>Peticiones, quejas, reclamos y sugerencias</h3>
+            <p>El residente crea la solicitud. La administración la atiende, responde y deja el estado visible.</p>
+          </article>
+          <article class="module-card reveal">
+            <p class="kicker">Reservas</p>
+            <h3>Zonas comunes, con reglas claras</h3>
+            <p>Cada espacio tiene capacidad, anticipación y, si aplica, aprobación de la administración.</p>
+          </article>
+          <article class="module-card reveal">
+            <p class="kicker">Visitantes</p>
+            <h3>Autorizaciones de ingreso, con vigencia</h3>
+            <p>El residente autoriza una visita. La administración verifica y registra ingreso y salida.</p>
+          </article>
         </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/inicio-residente.png" alt="Inicio de residente" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature alt reverse" id="pqrs">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">PQRS</p>
-          <h2>Peticiones, quejas, reclamos y sugerencias</h2>
-          <p>El residente crea la solicitud. La administración la atiende, responde y deja el estado visible.</p>
-          <ul>
-            <li>Bandeja por atender, en proceso y todas</li>
-            <li>Prioridad y estado con texto, no solo con color</li>
-            <li>El residente sigue su solicitud y sus comentarios</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/pqrs-admin.png" alt="Bandeja de PQRS" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature" id="reservas">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Reservas</p>
-          <h2>Zonas comunes, con reglas claras</h2>
-          <p>Cada espacio tiene capacidad, anticipación y, si aplica, aprobación de la administración.</p>
-          <ul>
-            <li>El residente elige espacio, fecha y franja</li>
-            <li>La administración aprueba, rechaza o bloquea</li>
-            <li>Las reservas propias quedan en Mis reservas</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/reservas.png" alt="Espacios para reservar" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature alt reverse" id="visitantes">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Visitantes</p>
-          <h2>Autorizaciones de ingreso, con vigencia</h2>
-          <p>El residente autoriza una visita. La administración verifica y registra ingreso y salida. Registrar una visita no es control físico ni garantiza seguridad.</p>
-          <ul>
-            <li>Vigentes, próximas e historial</li>
-            <li>Estados Activa, Programada y el resto del ciclo</li>
-            <li>La administración verifica la referencia en portería</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/visitantes.png" alt="Autorizaciones de visitantes" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature" id="pagos">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Pagos</p>
-          <h2>La cuota de administración, en cartera</h2>
-          <p>La deuda es de la unidad. El conjunto emite la cuota y puede cobrar con Wompi o marcar un pago hecho por fuera.</p>
-          <ul>
-            <li>Cartera por cobrar, borradores e historial</li>
-            <li>Los miembros de la unidad pueden pagar</li>
-            <li>Conjuno no retiene el dinero del conjunto</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/pagos-cartera.png" alt="Cartera de administración" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature alt reverse" id="correspondencia">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Correspondencia</p>
-          <h2>Lo que llega a portería, por unidad</h2>
-          <p>Paquetes, cartas y otros ítems físicos. La administración registra; la unidad puede marcar el retiro.</p>
-          <ul>
-            <li>Bandeja por retirar e historial</li>
-            <li>Foto opcional al registrar</li>
-            <li>El ítem queda asociado a la unidad</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/correspondencia.png" alt="Correspondencia en portería" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature" id="parqueaderos">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Parqueaderos</p>
-          <h2>Plazas de residentes y de visitantes</h2>
-          <p>Inventario, asignación a la unidad y reserva de parqueadero de visitante. Sin registro de vehículos.</p>
-          <ul>
-            <li>El residente ve las plazas de su unidad</li>
-            <li>La reserva de visitante no exige elegir plaza</li>
-            <li>Portería registra ingreso y salida solo de visitantes</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/parqueaderos.png" alt="Parqueaderos del conjunto" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature alt reverse" id="documentos">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Documentos</p>
-          <h2>Reglamentos, actas, circulares y certificados</h2>
-          <p>La administración publica documentos del conjunto o de una unidad. Residentes y propietarios pueden subir archivos a la bandeja.</p>
-          <ul>
-            <li>Texto, archivo o ambos</li>
-            <li>Publicación del conjunto visible para la comunidad</li>
-            <li>Bandeja de subidas para la administración</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/documentos.png" alt="Documentos publicados" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature" id="anuncios">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Anuncios y Novedades</p>
-          <h2>El aviso de la comunidad, en su tablero</h2>
-          <p>Solo un admin publica anuncios para toda la comunidad. Novedades es el tablero de anuncios y documentos. Un cobro no va ahí.</p>
-          <ul>
-            <li>Un anuncio tiene texto, archivo y fechas</li>
-            <li>Una circular también se ve en Documentos</li>
-            <li>Publicar crea una notificación corta</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/novedades.png" alt="Tablero Novedades" /></div></div>
-      </div>
-    </section>
-
-    <section class="feature alt reverse" id="mudanzas">
-      <div class="wrap feature-grid">
-        <div>
-          <p class="kicker">Mudanzas</p>
-          <h2>Agendar la salida del conjunto</h2>
-          <p>El residente agenda la mudanza de su residencia. Un admin puede hacerlo en su nombre. Cerrar la mudanza termina esa residencia.</p>
-          <ul>
-            <li>Hay una fecha; se puede cancelar o reagendar antes</li>
-            <li>Si hay cargos pendientes, es un aviso y no bloquea</li>
-            <li>La empresa de mudanza se anota como texto libre</li>
-          </ul>
-        </div>
-        <div class="ui-card"><div class="phone"><img src="assets/screens/mudanzas.png" alt="Mudanzas del conjunto" /></div></div>
+        <p class="all-link reveal">
+          <a class="btn btn-primary" href="funcionalidades.html">Ver todas las funcionalidades</a>
+        </p>
       </div>
     </section>
 
     <section class="close" id="demo">
-      <div class="wrap close-panel">
+      <div class="wrap close-panel reveal">
         <div>
           <h2>Solicita una demo para tu conjunto</h2>
           <p>Conversemos por WhatsApp. El equipo Conjuno atiende la incorporación; no hay un registro abierto.</p>
@@ -294,5 +162,6 @@
       <p>Alta asistida por Conjuno<br />WhatsApp +57 318 237 8772</p>
     </div>
   </footer>
+  <script src="motion.js" defer></script>
 </body>
 </html>
