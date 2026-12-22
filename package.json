@@ -1,0 +1,22 @@
+{
+  "name": "conjuno-landing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing de Conjuno para conjuntos residenciales. El CTA Solicitar demo abre WhatsApp https://wa.me/573182378772.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/spa-fallback.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.5"
+  }
+}

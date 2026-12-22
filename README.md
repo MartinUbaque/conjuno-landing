@@ -1,23 +1,43 @@
 # Conjuno landing
 
-Sitio estático para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Solicitar demo** abre WhatsApp [https://wa.me/573182378772](https://wa.me/573182378772).
+Landing en React + Vite para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Solicitar demo** abre WhatsApp [https://wa.me/573182378772](https://wa.me/573182378772).
 
 Este repositorio no publica ni despliega la página.
 
-## Cómo abrirla
-
-Desde esta carpeta:
+## Desarrollo
 
 ```bash
-python3 -m http.server 8080
+npm ci
+npm run dev
 ```
 
-Luego abre [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
+Luego abre [http://127.0.0.1:5173/](http://127.0.0.1:5173/).
 
-También puedes abrir `index.html` en el navegador.
+Rutas:
 
-## Diseño
+- `/` — inicio corto: hero, cómo funciona, módulos en tarjetas
+- `/funcionalidades` — los 11 módulos existentes
 
-La composición sigue los mockups aprobados en `conjuno-docs` (`design/mockups/landing/`, merge `24f87d5`). Marca: lockup horizontal real, Inter, petróleo `#0F666B` / `#084B55`.
+## Producción (para un deploy posterior)
 
-La página de inicio deja un recorrido corto y unos módulos. El listado completo está en [funcionalidades.html](funcionalidades.html). El movimiento respeta `prefers-reduced-motion`.
+```bash
+npm ci
+npm run build
+```
+
+| Campo | Valor |
+|-------|--------|
+| Comando de build | `npm ci && npm run build` |
+| Directorio de salida | `dist` |
+
+`npm run build` escribe la SPA en `dist/` y copia `index.html` a `dist/funcionalidades/index.html` y `dist/funcionalidades.html` para que un sitio estático pueda servir esas rutas.
+
+Vista previa local del build:
+
+```bash
+npm run preview
+```
+
+## Diseño y movimiento
+
+Marca: lockup horizontal real, Inter, petróleo `#0F666B` / `#084B55`. El movimiento usa Motion. Respeta `prefers-reduced-motion`. El contenido permanece visible si la animación no corre. No hay precios, cifras de clientes ni testimonios.
