@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Landing de Conjuno para conjuntos residenciales. El CTA Solicitar demo abre WhatsApp https://wa.me/573182378772.",
+  "description": "Landing de Conjuno para conjuntos residenciales. El CTA Agenda una demo abre WhatsApp https://wa.me/573182378772.",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/spa-fallback.mjs",

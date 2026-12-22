@@ -1,6 +1,6 @@
 # Conjuno landing
 
-Landing en React + Vite para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Solicitar demo** abre WhatsApp [https://wa.me/573182378772](https://wa.me/573182378772).
+Landing en React + Vite para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Agenda una demo** abre WhatsApp [https://wa.me/573182378772](https://wa.me/573182378772).
 
 Este repositorio no publica ni despliega la página.
 
@@ -15,7 +15,7 @@ Luego abre [http://127.0.0.1:5173/](http://127.0.0.1:5173/).
 
 Rutas:
 
-- `/` — inicio corto: hero, cómo funciona, módulos en tarjetas
+- `/` — inicio: hero, módulos con pantallas reales, cómo funciona, preguntas y demo
 - `/funcionalidades` — los 11 módulos existentes
 
 ## Producción (para un deploy posterior)

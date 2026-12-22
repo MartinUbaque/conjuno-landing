@@ -1,20 +1,21 @@
 import { motion, useReducedMotion } from "motion/react";
 import { Link } from "react-router-dom";
 import DemoClose from "../components/DemoClose.jsx";
-import HowWalkthrough from "../components/HowWalkthrough.jsx";
+import Faq from "../components/Faq.jsx";
+import ModuleExplorer from "../components/ModuleExplorer.jsx";
 import Reveal from "../components/Reveal.jsx";
-import { homeModules, WHATSAPP } from "../content.js";
+import { modules, WHATSAPP } from "../content.js";
 
 const steps = [
   {
     n: "01",
-    title: "Solicitar demo",
-    body: "El conjunto escribe por WhatsApp al +57 318 237 8772.",
+    title: "Agenda una demo",
+    body: "Escríbenos por WhatsApp al +57 318 237 8772.",
   },
   {
     n: "02",
-    title: "Conjuno incorpora el conjunto",
-    body: "Se registra la comunidad y se habilitan los servicios de ese conjunto.",
+    title: "Conjuno incorpora tu conjunto",
+    body: "Registramos la comunidad y habilitamos los servicios acordados.",
   },
   {
     n: "03",
@@ -23,31 +24,30 @@ const steps = [
   },
   {
     n: "04",
-    title: "Residentes usan los servicios",
+    title: "Los residentes usan los servicios",
     body: "Cada persona ve su conjunto, su unidad y los módulos habilitados.",
   },
 ];
 
-const audience = [
+const audiences = [
   {
-    n: "01",
-    title: "Administración",
-    body: "Atiende PQRS, reservas, visitas, correspondencia, cartera, documentos, anuncios y mudanzas del conjunto.",
+    kicker: "Administración",
+    title: "La operación del conjunto, en un solo lugar",
+    body: "Atiende PQRS, reservas, visitas, correspondencia, cartera, documentos, anuncios y mudanzas. Cada módulo lo habilita el equipo Conjuno.",
+    image: "/assets/screens/inicio-admin.png",
+    alt: "Inicio de administración",
   },
   {
-    n: "02",
-    title: "Residentes",
+    kicker: "Residentes",
+    title: "Tu unidad y los servicios habilitados",
     body: "Crean solicitudes, reservan espacios, autorizan visitas, consultan avisos y pagan la cuota de su unidad.",
-  },
-  {
-    n: "03",
-    title: "Un conjunto, un contexto",
-    body: "Los datos viven en el conjunto. Una persona puede tener más de un vínculo, sin mezclar comunidades.",
+    image: "/assets/screens/inicio-residente.png",
+    alt: "Inicio de residente",
   },
 ];
 
 const rise = {
-  hidden: { opacity: 0, y: 48 },
+  hidden: { opacity: 0, y: 36 },
   show: { opacity: 1, y: 0 },
 };
 
@@ -73,19 +73,19 @@ export default function Home() {
             animate="show"
             variants={{
               hidden: {},
-              show: { transition: { staggerChildren: 0.12, delayChildren: 0.08 } },
+              show: { transition: { staggerChildren: 0.1, delayChildren: 0.06 } },
             }}
           >
             <motion.p
               className="eyebrow"
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
               Para conjuntos residenciales
             </motion.p>
             <motion.h1
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
               Tu conjunto,
               <br />
@@ -94,16 +94,16 @@ export default function Home() {
             <motion.p
               className="lede"
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             >
-              Conjuno reúne la administración y el día a día de la comunidad:
+              Conjuno reúne la administración y el día a día de tu comunidad:
               trámites, reservas, visitas, avisos y los módulos que el equipo
-              habilita para cada conjunto.
+              habilita para tu conjunto.
             </motion.p>
             <motion.p
               className="lede lede-follow"
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             >
               Conjuno facilita el trabajo de los administradores, porteros y
               personas de servicio.
@@ -111,7 +111,7 @@ export default function Home() {
             <motion.div
               className="hero-actions"
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
               <a
                 className="btn btn-light"
@@ -119,123 +119,111 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Solicitar demo
+                Agenda una demo
               </a>
-              <a className="btn btn-ghost" href="#como">
-                Ver cómo funciona
+              <a className="btn btn-ghost" href="#modulos">
+                Ver los módulos
               </a>
             </motion.div>
             <motion.p
               className="hero-note"
               variants={reduce ? undefined : rise}
-              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
               El alta del conjunto la hace Conjuno. WhatsApp +57 318 237 8772.
             </motion.p>
           </motion.div>
           <div className="hero-stage" aria-hidden="true">
-            <motion.div
-              className="phone back"
-              initial={reduce ? false : { opacity: 0, y: 72, rotate: 10, scale: 0.92 }}
-              animate={
-                reduce
-                  ? { opacity: 0.96, rotate: 4, y: 0, scale: 1 }
-                  : {
-                      opacity: 0.96,
-                      rotate: [4, 6, 4],
-                      y: [0, -26, 0],
-                      scale: 1,
-                    }
-              }
-              transition={
-                reduce
-                  ? { duration: 0 }
-                  : {
-                      opacity: { duration: 0.7, delay: 0.28 },
-                      scale: { duration: 0.7, delay: 0.28 },
-                      rotate: {
-                        duration: 6.4,
-                        delay: 0.9,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                      y: {
-                        duration: 5.6,
-                        delay: 0.9,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                    }
-              }
-            >
+            <div className="phone back">
               <img src="/assets/screens/inicio-admin.png" alt="" />
-            </motion.div>
-            <motion.div
-              className="phone front"
-              initial={reduce ? false : { opacity: 0, y: 84, scale: 0.9 }}
-              animate={
-                reduce
-                  ? { opacity: 1, y: 0, scale: 1 }
-                  : { opacity: 1, y: [0, -28, 0], scale: 1 }
-              }
-              transition={
-                reduce
-                  ? { duration: 0 }
-                  : {
-                      opacity: { duration: 0.7, delay: 0.18 },
-                      scale: { duration: 0.7, delay: 0.18 },
-                      y: {
-                        duration: 4.2,
-                        delay: 0.85,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      },
-                    }
-              }
-            >
+            </div>
+            <div className="phone front">
               <img src="/assets/screens/inicio-residente.png" alt="" />
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="block how-block" id="como">
-        <HowWalkthrough steps={steps} />
+      <section className="block" id="partida">
+        <div className="wrap split">
+          <Reveal>
+            <p className="kicker">El punto de partida</p>
+            <h2 className="display">
+              Tu conjunto necesita ver lo pendiente, no buscarlo en varios lados.
+            </h2>
+          </Reveal>
+          <Reveal>
+            <p className="lead">
+              Inicio muestra lo urgente del día. PQRS, reservas, visitas,
+              correspondencia, pagos y avisos quedan en el mismo conjunto, con
+              información distinta para la administración y para cada residente.
+            </p>
+            <p className="lead">
+              Conjuno facilita el trabajo de los administradores, porteros y
+              personas de servicio.
+            </p>
+          </Reveal>
+        </div>
       </section>
 
       <section className="block alt" id="modulos">
         <div className="wrap">
           <Reveal>
-            <p className="kicker">Producto</p>
-            <h2 className="display">Lo que el conjunto puede usar</h2>
+            <p className="kicker">Recorre tu conjunto</p>
+            <h2 className="display">Elige un módulo y mira la pantalla real</h2>
             <p className="lead">
-              Residentes y administración comparten Conjuno, con información y
-              acciones distintas. Cada módulo lo habilita el equipo Conjuno.
+              Estos son los módulos que Conjuno ya tiene. El equipo habilita
+              cada uno para tu conjunto.
             </p>
           </Reveal>
-          <div className="trio">
-            {audience.map((item, index) => (
-              <Reveal
-                as="article"
-                className="audience-card"
-                key={item.n}
-                delay={index * 0.08}
-                hover
-              >
-                <div className="n">{item.n}</div>
+          <ModuleExplorer />
+        </div>
+      </section>
+
+      <section className="block" id="roles">
+        <div className="wrap">
+          <Reveal>
+            <p className="kicker">Quién lo usa</p>
+            <h2 className="display">Administración y residentes, un solo conjunto</h2>
+            <p className="lead">
+              Cada persona ve su conjunto, su unidad y los módulos habilitados.
+              Una persona puede tener más de un vínculo, sin mezclar comunidades.
+            </p>
+          </Reveal>
+          <div className="role-grid">
+            {audiences.map((item) => (
+              <Reveal as="article" className="role-card" key={item.kicker}>
+                <div className="role-phone">
+                  <div className="phone">
+                    <img src={item.image} alt={item.alt} />
+                  </div>
+                </div>
+                <p className="kicker">{item.kicker}</p>
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
 
-          <div className="module-preview">
-            {homeModules.map((item, index) => (
+      <section className="block alt" id="catalogo">
+        <div className="wrap">
+          <Reveal>
+            <p className="kicker">Funcionalidades</p>
+            <h2 className="display">Los módulos de tu conjunto, en Conjuno</h2>
+            <p className="lead">
+              El catálogo completo, con el detalle de cada módulo, está en la
+              página de funcionalidades.
+            </p>
+          </Reveal>
+          <div className="catalog">
+            {modules.map((item, index) => (
               <Reveal
                 as="article"
-                className="module-card"
+                className="catalog-card"
                 key={item.id}
-                delay={index * 0.07}
+                delay={index * 0.04}
                 hover
               >
                 <p className="kicker">{item.kicker}</p>
@@ -249,6 +237,87 @@ export default function Home() {
               Ver todas las funcionalidades
             </Link>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="block" id="como">
+        <div className="wrap">
+          <Reveal>
+            <p className="kicker">Cómo funciona</p>
+            <h2 className="display">
+              Agenda una demo. Conjuno incorpora tu conjunto y deja lista la
+              administración.
+            </h2>
+            <p className="lead">
+              No hay un registro abierto. Habilitamos los módulos acordados para
+              que la administración y los residentes usen Conjuno.
+            </p>
+          </Reveal>
+          <ol className="how-steps">
+            {steps.map((step) => (
+              <Reveal as="li" className="how-step" key={step.n}>
+                <span>{step.n}</span>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="block alt" id="confianza">
+        <div className="wrap">
+          <Reveal>
+            <p className="kicker">Cómo queda organizado</p>
+            <h2 className="display">Cada dato vive en tu conjunto</h2>
+            <p className="lead">
+              Estas son reglas del producto, no cifras ni promesas de resultado.
+            </p>
+          </Reveal>
+          <div className="trust-grid">
+            <Reveal as="article" className="trust-card">
+              <h3>Un conjunto, un contexto</h3>
+              <p>
+                Los datos viven en el conjunto. Una persona puede tener más de
+                un vínculo, sin mezclar comunidades.
+              </p>
+            </Reveal>
+            <Reveal as="article" className="trust-card">
+              <h3>El alta la hace Conjuno</h3>
+              <p>
+                No hay un registro abierto. El equipo incorpora la comunidad y
+                habilita los módulos acordados.
+              </p>
+            </Reveal>
+            <Reveal as="article" className="trust-card">
+              <h3>La visita queda registrada</h3>
+              <p>
+                El residente autoriza. La administración verifica ingreso y
+                salida. Eso no es control físico ni garantiza seguridad.
+              </p>
+            </Reveal>
+            <Reveal as="article" className="trust-card">
+              <h3>La cuota es de la unidad</h3>
+              <p>
+                El conjunto emite la cuota. Conjuno no retiene el dinero. Un
+                pago puede hacerse con Wompi o marcarse si se hizo por fuera.
+              </p>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section className="block" id="preguntas">
+        <div className="wrap faq-wrap">
+          <Reveal>
+            <p className="kicker">Preguntas</p>
+            <h2 className="display">Lo que suele preguntar la administración</h2>
+            <p className="lead">
+              Respuestas con lo que Conjuno ya hace. Si tu conjunto necesita
+              verlo en operación, agenda una demo.
+            </p>
+          </Reveal>
+          <Faq />
         </div>
       </section>
 
