@@ -16,7 +16,7 @@ Luego abre [http://127.0.0.1:5173/](http://127.0.0.1:5173/).
 Rutas:
 
 - `/` — inicio: hero, módulos con pantallas reales, cómo funciona, preguntas y demo
-- `/funcionalidades` — los 11 módulos existentes
+- `/funcionalidades` — PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios
 
 ## Producción (para un deploy posterior)
 

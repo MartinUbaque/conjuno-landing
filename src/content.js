@@ -2,21 +2,6 @@ export const WHATSAPP = "https://wa.me/573182378772";
 
 export const modules = [
   {
-    id: "inicio",
-    kicker: "Inicio",
-    title: "Lo urgente del conjunto, primero",
-    body: "Inicio es un feed de tarjetas. Muestra lo importante del día: una reserva próxima, un pago y los avisos de la comunidad.",
-    image: "/assets/screens/inicio-residente.png",
-    imageAlt: "Inicio de residente",
-    points: [
-      "La reserva muestra la imagen del espacio, con la información debajo",
-      "Documentos, circulares y anuncios llevan extracto y ficha de archivo",
-      "Pago, visita, PQRS y correspondencia van como tarjetas, sin fotos inventadas",
-      "Novedades sigue en el menú de abajo; las notificaciones, en la campana de arriba",
-      "Tocar una tarjeta abre el módulo que ya existe",
-    ],
-  },
-  {
     id: "pqrs",
     kicker: "PQRS",
     title: "Peticiones, quejas, reclamos y sugerencias",
@@ -166,7 +151,7 @@ export const faqs = [
   },
   {
     q: "¿Qué puede usar tu conjunto?",
-    a: "Inicio, PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios.",
+    a: "PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios.",
   },
   {
     q: "¿Registrar una visita garantiza la seguridad?",
