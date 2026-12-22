@@ -155,6 +155,29 @@ export const modules = [
   },
 ];
 
-export const homeModules = modules.filter((item) =>
-  ["inicio", "pqrs", "reservas", "visitantes"].includes(item.id)
-);
+export const faqs = [
+  {
+    q: "¿Cómo agenda mi conjunto una demo?",
+    a: "Escríbenos por WhatsApp al +57 318 237 8772. No hay un registro abierto. El equipo Conjuno hace el alta del conjunto.",
+  },
+  {
+    q: "¿Quién habilita los módulos?",
+    a: "El equipo Conjuno habilita cada módulo para tu conjunto. Residentes y administración comparten el producto, con información y acciones distintas.",
+  },
+  {
+    q: "¿Qué puede usar tu conjunto?",
+    a: "Inicio, PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios.",
+  },
+  {
+    q: "¿Registrar una visita garantiza la seguridad?",
+    a: "No. El residente autoriza una visita y la administración verifica y registra ingreso y salida. Registrar una visita no es control físico ni garantiza seguridad.",
+  },
+  {
+    q: "¿Conjuno retiene el dinero de la cuota?",
+    a: "No. La deuda es de la unidad. El conjunto emite la cuota y puede cobrar con Wompi o marcar un pago hecho por fuera. Conjuno no retiene el dinero del conjunto.",
+  },
+  {
+    q: "¿Quién publica anuncios y documentos?",
+    a: "Solo un admin publica anuncios. La administración publica documentos del conjunto o de una unidad. Un anuncio aparece en el tablero Novedades.",
+  },
+];
