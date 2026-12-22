@@ -35,14 +35,14 @@ const audiences = [
     title: "La operación del conjunto, en un solo lugar",
     body: "Atiende PQRS, reservas, visitas, correspondencia, cartera, documentos, anuncios y mudanzas. Cada módulo lo habilita el equipo Conjuno.",
     image: "/assets/screens/inicio-admin.png",
-    alt: "Inicio de administración",
+    alt: "Pantalla de administración",
   },
   {
     kicker: "Residentes",
     title: "Tu unidad y los servicios habilitados",
     body: "Crean solicitudes, reservan espacios, autorizan visitas, consultan avisos y pagan la cuota de su unidad.",
     image: "/assets/screens/inicio-residente.png",
-    alt: "Inicio de residente",
+    alt: "Pantalla de residente",
   },
 ];
 
@@ -154,9 +154,9 @@ export default function Home() {
           </Reveal>
           <Reveal>
             <p className="lead">
-              Inicio muestra lo urgente del día. PQRS, reservas, visitas,
-              correspondencia, pagos y avisos quedan en el mismo conjunto, con
-              información distinta para la administración y para cada residente.
+              PQRS, reservas, visitas, correspondencia, pagos y avisos quedan
+              en el mismo conjunto, con información distinta para la
+              administración y para cada residente.
             </p>
             <p className="lead">
               Conjuno facilita el trabajo de los administradores, porteros y
