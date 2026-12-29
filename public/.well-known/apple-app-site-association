@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "BMWK2K72KC.com.conjuno.conjunoApp2",
+        "appIDs": ["BMWK2K72KC.com.conjuno.conjunoApp2"],
+        "paths": ["/abrir", "/abrir/"],
+        "components": [
+          {
+            "/": "/abrir"
+          },
+          {
+            "/": "/abrir/"
+          }
+        ]
+      }
+    ]
+  }
+}

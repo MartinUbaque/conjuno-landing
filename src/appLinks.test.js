@@ -20,11 +20,27 @@ test("assetlinks.json names the Android package and the founder debug SHA-256", 
   ]);
 });
 
-test("the landing does not publish apple-app-site-association", () => {
+test("apple-app-site-association opens only /abrir for the confirmed iOS app", () => {
+  const raw = readFileSync(
+    join(root, "public/.well-known/apple-app-site-association"),
+    "utf8",
+  );
+  const parsed = JSON.parse(raw);
+  const detail = parsed.applinks.details[0];
+  assert.equal(detail.appID, "BMWK2K72KC.com.conjuno.conjunoApp2");
+  assert.deepEqual(detail.appIDs, ["BMWK2K72KC.com.conjuno.conjunoApp2"]);
+  assert.deepEqual(detail.paths, ["/abrir", "/abrir/"]);
+  assert.deepEqual(
+    detail.components.map((item) => item["/"]),
+    ["/abrir", "/abrir/"],
+  );
+  assert.equal(raw.includes("password/reset"), false);
+  assert.equal(detail.paths.includes("/"), false);
+  assert.equal(detail.paths.includes("*"), false);
   assert.throws(
     () =>
       readFileSync(
-        join(root, "public/.well-known/apple-app-site-association"),
+        join(root, "public/.well-known/apple-app-site-association.json"),
         "utf8",
       ),
     { code: "ENOENT" },

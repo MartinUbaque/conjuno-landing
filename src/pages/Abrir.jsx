@@ -7,8 +7,8 @@ export default function Abrir() {
         <p className="kicker">App</p>
         <h1 className="display">Abrir Conjuno</h1>
         <p className="lead">
-          Si la app de Conjuno está instalada en este teléfono Android, este
-          enlace la abre. Si no, puedes seguir en la web o volver al inicio.
+          Si la app de Conjuno está instalada en este teléfono, este enlace la
+          abre. Si no, puedes seguir en la web o volver al inicio.
         </p>
         <p className="auth-back">
           <Link to="/">Volver al inicio</Link>
