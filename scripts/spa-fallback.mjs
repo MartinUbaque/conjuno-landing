@@ -9,3 +9,7 @@ const index = join(dist, "index.html");
 mkdirSync(join(dist, "funcionalidades"), { recursive: true });
 copyFileSync(index, join(dist, "funcionalidades", "index.html"));
 copyFileSync(index, join(dist, "funcionalidades.html"));
+
+mkdirSync(join(dist, "password", "reset"), { recursive: true });
+copyFileSync(index, join(dist, "password", "reset", "index.html"));
+copyFileSync(index, join(dist, "password", "reset.html"));

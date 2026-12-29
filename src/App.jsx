@@ -4,6 +4,7 @@ import SiteFooter from "./components/SiteFooter.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
 import Funcionalidades from "./pages/Funcionalidades.jsx";
 import Home from "./pages/Home.jsx";
+import PasswordReset from "./pages/PasswordReset.jsx";
 
 function ScrollManager() {
   const location = useLocation();
@@ -27,9 +28,10 @@ function TitleManager() {
   const location = useLocation();
 
   useEffect(() => {
-    document.title =
-      location.pathname.startsWith("/funcionalidades")
-        ? "Funcionalidades · Conjuno"
+    document.title = location.pathname.startsWith("/funcionalidades")
+      ? "Funcionalidades · Conjuno"
+      : location.pathname.startsWith("/password/reset")
+        ? "Restablecer contraseña · Conjuno"
         : "Conjuno · para conjuntos residenciales";
   }, [location.pathname]);
 
@@ -49,6 +51,9 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/funcionalidades" element={<Funcionalidades />} />
         <Route path="/funcionalidades.html" element={<Funcionalidades />} />
+        <Route path="/password/reset" element={<PasswordReset />} />
+        <Route path="/password/reset/" element={<PasswordReset />} />
+        <Route path="/password/reset.html" element={<PasswordReset />} />
         <Route path="*" element={<Home />} />
       </Routes>
       <SiteFooter />
