@@ -13,10 +13,18 @@ npm run dev
 
 Luego abre [http://127.0.0.1:5173/](http://127.0.0.1:5173/).
 
+Pruebas del cliente de restablecimiento:
+
+```bash
+npm test
+```
+
 Rutas:
 
 - `/` — inicio: hero, módulos con pantallas reales, cómo funciona, preguntas y demo
 - `/funcionalidades` — PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios
+- `/password/reset` — pedir el enlace de restablecimiento, o elegir una contraseña nueva si la URL trae `token`
+- `/password/reset?token=…` — el enlace del correo de recuperación
 
 ## Producción (para un deploy posterior)
 
@@ -30,7 +38,7 @@ npm run build
 | Comando de build | `npm ci && npm run build` |
 | Directorio de salida | `dist` |
 
-`npm run build` escribe la SPA en `dist/` y copia `index.html` a `dist/funcionalidades/index.html` y `dist/funcionalidades.html` para que un sitio estático pueda servir esas rutas.
+`npm run build` escribe la SPA en `dist/` y copia `index.html` a `dist/funcionalidades/index.html`, `dist/funcionalidades.html`, `dist/password/reset/index.html` y `dist/password/reset.html` para que un sitio estático pueda servir esas rutas.
 
 Vista previa local del build:
 
