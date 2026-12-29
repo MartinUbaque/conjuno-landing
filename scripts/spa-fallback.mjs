@@ -13,3 +13,7 @@ copyFileSync(index, join(dist, "funcionalidades.html"));
 mkdirSync(join(dist, "password", "reset"), { recursive: true });
 copyFileSync(index, join(dist, "password", "reset", "index.html"));
 copyFileSync(index, join(dist, "password", "reset.html"));
+
+mkdirSync(join(dist, "abrir"), { recursive: true });
+copyFileSync(index, join(dist, "abrir", "index.html"));
+copyFileSync(index, join(dist, "abrir.html"));

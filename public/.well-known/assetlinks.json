@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.conjuno.conjuno_app_2",
+      "sha256_cert_fingerprints": [
+        "96:E9:3B:71:C2:28:0F:B4:80:E0:44:90:58:9A:DB:00:9C:C3:6E:11:58:03:00:64:31:7F:D2:55:09:5F:C8:EA"
+      ]
+    }
+  }
+]
