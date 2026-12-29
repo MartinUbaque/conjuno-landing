@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import SiteFooter from "./components/SiteFooter.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
+import Abrir from "./pages/Abrir.jsx";
 import Funcionalidades from "./pages/Funcionalidades.jsx";
 import Home from "./pages/Home.jsx";
 import PasswordReset from "./pages/PasswordReset.jsx";
@@ -32,7 +33,9 @@ function TitleManager() {
       ? "Funcionalidades · Conjuno"
       : location.pathname.startsWith("/password/reset")
         ? "Restablecer contraseña · Conjuno"
-        : "Conjuno · para conjuntos residenciales";
+        : location.pathname === "/abrir" || location.pathname === "/abrir/"
+          ? "Abrir Conjuno"
+          : "Conjuno · para conjuntos residenciales";
   }, [location.pathname]);
 
   return null;
@@ -54,6 +57,9 @@ export default function App() {
         <Route path="/password/reset" element={<PasswordReset />} />
         <Route path="/password/reset/" element={<PasswordReset />} />
         <Route path="/password/reset.html" element={<PasswordReset />} />
+        <Route path="/abrir" element={<Abrir />} />
+        <Route path="/abrir/" element={<Abrir />} />
+        <Route path="/abrir.html" element={<Abrir />} />
         <Route path="*" element={<Home />} />
       </Routes>
       <SiteFooter />

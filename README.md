@@ -25,6 +25,9 @@ Rutas:
 - `/funcionalidades` — PQRS, Reservas, Visitantes, Novedades, Correspondencia, Pagos, Parqueaderos, Documentos, Mudanzas y Anuncios
 - `/password/reset` — pedir el enlace de restablecimiento, o elegir una contraseña nueva si la URL trae `token`
 - `/password/reset?token=…` — el enlace del correo de recuperación
+- `/abrir` — respaldo web de los botones de correo que abren la app si está instalada
+- `/.well-known/assetlinks.json` — asociación Android App Links
+- `/.well-known/apple-app-site-association` — Universal Links de iOS, solo `/abrir`
 
 ## Producción (para un deploy posterior)
 
@@ -38,7 +41,7 @@ npm run build
 | Comando de build | `npm ci && npm run build` |
 | Directorio de salida | `dist` |
 
-`npm run build` escribe la SPA en `dist/` y copia `index.html` a `dist/funcionalidades/index.html`, `dist/funcionalidades.html`, `dist/password/reset/index.html` y `dist/password/reset.html` para que un sitio estático pueda servir esas rutas.
+`npm run build` escribe la SPA en `dist/` y copia `index.html` a `dist/funcionalidades/index.html`, `dist/funcionalidades.html`, `dist/password/reset/index.html`, `dist/password/reset.html`, `dist/abrir/index.html` y `dist/abrir.html` para que un sitio estático pueda servir esas rutas. `public/.well-known/assetlinks.json` y `public/.well-known/apple-app-site-association` se copian a `dist/.well-known/`. El archivo de Apple no lleva extensión.
 
 Vista previa local del build:
 
