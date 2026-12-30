@@ -27,7 +27,7 @@ Si pagaste en efectivo, por transferencia o por otro medio fuera de la app, la d
 4. La administración revisa el pago en Wompi y en su cuenta, y te responde en máximo **15 días hábiles**.
 5. Si la devolución procede, la administración te informa el valor, el medio y la fecha en que la tramitó.
 
-Si no sabes cómo contactar a tu administración, escríbenos por WhatsApp al [POR COMPLETAR: teléfono de atención].
+Si no sabes cómo contactar a tu administración, escríbenos a [POR COMPLETAR: correo de contacto de Conjuno].
 
 ## 3. Qué pasa en cada caso
 
@@ -91,7 +91,7 @@ Esta política no limita los derechos que te da la ley. Si no estás de acuerdo 
 ## 8. Contacto
 
 - **Por el cobro o la devolución:** la administración de tu conjunto.
-- **Por una falla de la app:** WhatsApp [POR COMPLETAR: teléfono de atención].
+- **Por una falla de la app:** [POR COMPLETAR: correo de contacto de Conjuno].
 - **Empresa:** [POR COMPLETAR: razón social], NIT [POR COMPLETAR: NIT], [POR COMPLETAR: domicilio].
 
 Consulta también los [Términos y condiciones](/terms) y la [Política de privacidad](/privacy).

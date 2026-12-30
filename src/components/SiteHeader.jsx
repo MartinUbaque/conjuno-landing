@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { WHATSAPP } from "../content.js";
+import { DEMO_MAILTO } from "../content.js";
 
 export default function SiteHeader() {
   const location = useLocation();
@@ -55,18 +55,14 @@ export default function SiteHeader() {
           </Link>
           <a
             className="btn btn-primary nav-cta-menu"
-            href={WHATSAPP}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={DEMO_MAILTO}
           >
             Agenda una demo
           </a>
         </nav>
         <a
           className="btn btn-primary nav-cta"
-          href={WHATSAPP}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={DEMO_MAILTO}
         >
           Agenda una demo
         </a>

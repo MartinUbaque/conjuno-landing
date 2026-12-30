@@ -4,13 +4,13 @@ import DemoClose from "../components/DemoClose.jsx";
 import Faq from "../components/Faq.jsx";
 import ModuleExplorer from "../components/ModuleExplorer.jsx";
 import Reveal from "../components/Reveal.jsx";
-import { modules, WHATSAPP } from "../content.js";
+import { DEMO_MAILTO, modules, SALES_EMAIL } from "../content.js";
 
 const steps = [
   {
     n: "01",
     title: "Agenda una demo",
-    body: "Escríbenos por WhatsApp al +57 318 237 8772.",
+    body: `Escríbenos a ${SALES_EMAIL}.`,
   },
   {
     n: "02",
@@ -113,12 +113,7 @@ export default function Home() {
               variants={reduce ? undefined : rise}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
-              <a
-                className="btn btn-light"
-                href={WHATSAPP}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a className="btn btn-light" href={DEMO_MAILTO}>
                 Agenda una demo
               </a>
               <a className="btn btn-ghost" href="#modulos">
@@ -130,7 +125,8 @@ export default function Home() {
               variants={reduce ? undefined : rise}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
-              El alta del conjunto la hace Conjuno. WhatsApp +57 318 237 8772.
+              El alta del conjunto la hace Conjuno. Escríbenos a{" "}
+              {SALES_EMAIL}.
             </motion.p>
           </motion.div>
           <div className="hero-stage" aria-hidden="true">

@@ -1,5 +1,5 @@
 import Reveal from "./Reveal.jsx";
-import { WHATSAPP } from "../content.js";
+import { DEMO_MAILTO, SALES_EMAIL } from "../content.js";
 
 export default function DemoClose() {
   return (
@@ -11,15 +11,10 @@ export default function DemoClose() {
             Te mostramos Conjuno con los módulos de tu comunidad. El equipo
             Conjuno atiende la incorporación; no hay un registro abierto.
           </p>
-          <p className="phone-line">+57 318 237 8772</p>
+          <p className="contact-line">{SALES_EMAIL}</p>
         </div>
         <div className="close-actions">
-          <a
-            className="btn btn-light"
-            href={WHATSAPP}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a className="btn btn-light" href={DEMO_MAILTO}>
             Agenda una demo
           </a>
         </div>
