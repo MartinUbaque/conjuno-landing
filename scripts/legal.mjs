@@ -29,6 +29,15 @@ const marcadores = [
     ],
   },
   { dato: "telefonoAtencion", etiquetas: ["teléfono de atención"] },
+  {
+    dato: "correoSoporte",
+    etiquetas: [
+      "correo de contacto",
+      "correo de contacto de Conjuno",
+      "correo de datos personales",
+    ],
+  },
+  { dato: "correoVentas", etiquetas: ["correo de ventas"] },
   { dato: "areaDatosPersonales", etiquetas: ["persona o área"] },
   {
     dato: "alcanceApple",

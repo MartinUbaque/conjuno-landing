@@ -16,7 +16,7 @@ Esta política explica qué datos personales se usan en Conjuno, para qué, qui�
 - NIT: [POR COMPLETAR: NIT]
 - Domicilio: [POR COMPLETAR: domicilio y dirección]
 - Teléfono: [POR COMPLETAR: teléfono de atención]
-- Canal para datos personales: WhatsApp [POR COMPLETAR: teléfono de atención]
+- Correo para datos personales: [POR COMPLETAR: correo de datos personales]
 - Persona o área encargada: [POR COMPLETAR: persona o área]
 
 Los datos de contacto de tu conjunto te los da su administración.
@@ -143,7 +143,7 @@ Puedes:
 
 En la app puedes corregir tu nombre y teléfono, cambiar o borrar tu foto y borrar tus visitantes favoritos.
 
-**Para lo demás,** escribe por WhatsApp al [POR COMPLETAR: teléfono de atención] o a la administración de tu conjunto. Indica tu nombre, qué pides, los hechos y un medio de respuesta. Podremos verificar tu identidad. No envíes copia de tu documento si no te la pedimos.
+**Para lo demás,** escribe a [POR COMPLETAR: correo de datos personales] o a la administración de tu conjunto. Indica tu nombre, qué pides, los hechos y un medio de respuesta. Podremos verificar tu identidad. No envíes copia de tu documento si no te la pedimos.
 
 | Solicitud | Plazo de respuesta |
 |---|---|

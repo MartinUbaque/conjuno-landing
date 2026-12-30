@@ -684,7 +684,7 @@ section.alt .ui-card { background: var(--base); }
   line-height: 44px;
 }
 .close-panel p { margin: 0; color: #d5e8e8; font-size: 16px; line-height: 24px; }
-.close-panel .phone-line { margin-top: 14px; color: #fff; font-weight: 600; }
+.close-panel .contact-line { margin-top: 14px; color: #fff; font-weight: 600; }
 .close-actions { display: flex; justify-content: flex-end; }
 
 .auth-page {

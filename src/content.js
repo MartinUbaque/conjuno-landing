@@ -1,4 +1,6 @@
-export const WHATSAPP = "https://wa.me/573182378772";
+export const SALES_EMAIL = "ventas@conjuno.com";
+
+export const DEMO_MAILTO = `mailto:${SALES_EMAIL}?subject=${encodeURIComponent("Quiero una demo de Conjuno")}`;
 
 export const SITE_DESCRIPTION =
   "Conjuno reúne la administración y el día a día de tu conjunto. Agenda una demo. El alta del conjunto la hace Conjuno.";
@@ -146,7 +148,7 @@ export const modules = [
 export const faqs = [
   {
     q: "¿Cómo agenda mi conjunto una demo?",
-    a: "Escríbenos por WhatsApp al +57 318 237 8772. No hay un registro abierto. El equipo Conjuno hace el alta del conjunto.",
+    a: `Escríbenos a ${SALES_EMAIL}. No hay un registro abierto. El equipo Conjuno hace el alta del conjunto.`,
   },
   {
     q: "¿Quién habilita los módulos?",

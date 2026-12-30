@@ -14,8 +14,8 @@ import {
   readLegalSource,
 } from "../scripts/legal.mjs";
 import { writeRoutes } from "../scripts/spa-fallback.mjs";
-import viteConfig from "../vite.config.js";
-import { SITE_DESCRIPTION } from "./content.js";
+import viteConfig, { contactPlugin } from "../vite.config.js";
+import { DEMO_MAILTO, SALES_EMAIL, SITE_DESCRIPTION } from "./content.js";
 import { datosEmpresa } from "./legal/datos-empresa.js";
 import { legalPageFor, legalPages } from "./legal/pages.js";
 
@@ -36,7 +36,7 @@ function buildSite(outDir, datos, mode = "production") {
     configFile: false,
     logLevel: "silent",
     mode,
-    plugins: [legalPlugin({ datos }), react()],
+    plugins: [contactPlugin(), legalPlugin({ datos }), react()],
     build: { outDir, emptyOutDir: true },
   });
 }
@@ -160,6 +160,49 @@ describe("build", () => {
     }
     const output = readTree(dist);
     assert.doesNotMatch(output, /POR COMPLETAR|notas internas/i);
+  });
+
+  it("el sitio publicado usa solo los correos de contacto", async () => {
+    const dist = join(tmp, "contacto");
+    await buildSite(dist, datosEmpresa);
+    writeRoutes(dist);
+    const output = readTree(dist);
+    assert.doesNotMatch(output, /wa\.me|whatsapp|%DEMO_MAILTO%|%SALES_EMAIL%/i);
+    assert.deepEqual(
+      [...new Set(output.match(/[\w.-]+@conjuno\.com/g))].sort(),
+      ["soporte@conjuno.com", "ventas@conjuno.com"],
+    );
+
+    const home = readFileSync(join(dist, "index.html"), "utf8");
+    assert.ok(home.includes(`<a href="${DEMO_MAILTO}">${SALES_EMAIL}</a>`));
+
+    const emails = Object.fromEntries(
+      loadLegalPages().map((page) => [
+        page.path,
+        [...page.html.matchAll(/href="mailto:([^"]+)"/g)].map((m) => m[1]),
+      ]),
+    );
+    const soporte = "soporte@conjuno.com";
+    assert.deepEqual(emails, {
+      "/terms": [soporte, soporte, soporte, soporte, "ventas@conjuno.com"],
+      "/privacy": [soporte, soporte],
+      "/refunds": [soporte, soporte],
+    });
+  });
+
+  it("el botón de demo abre un correo a ventas con asunto", () => {
+    const url = new URL(DEMO_MAILTO);
+    assert.equal(url.protocol, "mailto:");
+    assert.equal(url.pathname, "ventas@conjuno.com");
+    assert.equal(url.searchParams.get("subject"), "Quiero una demo de Conjuno");
+    assert.doesNotMatch(DEMO_MAILTO, /[\s+]/);
+  });
+
+  it("el teléfono sale solo como dato de la empresa", () => {
+    const phones = loadLegalPages().map(
+      (page) => page.html.split(datosEmpresa.telefonoAtencion).length - 1,
+    );
+    assert.deepEqual(phones, [1, 1, 0]);
   });
 
   it("la vista previa conserva los marcadores", async () => {

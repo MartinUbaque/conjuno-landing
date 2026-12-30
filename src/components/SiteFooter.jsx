@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { modules, WHATSAPP } from "../content.js";
+import { DEMO_MAILTO, modules, SALES_EMAIL } from "../content.js";
 import { legalPages } from "../legal/pages.js";
 
 export default function SiteFooter() {
@@ -34,10 +34,8 @@ export default function SiteFooter() {
           <h2>Empezar</h2>
           <a href="/#como">Cómo funciona</a>
           <a href="/#preguntas">Preguntas</a>
-          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-            Agenda una demo
-          </a>
-          <p>WhatsApp +57 318 237 8772</p>
+          <a href={DEMO_MAILTO}>Agenda una demo</a>
+          <p>{SALES_EMAIL}</p>
         </div>
       </div>
       <nav className="wrap foot-legal" aria-label="Legal">

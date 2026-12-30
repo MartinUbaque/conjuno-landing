@@ -1,6 +1,6 @@
 # Conjuno landing
 
-Landing en React + Vite para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Agenda una demo** abre WhatsApp [https://wa.me/573182378772](https://wa.me/573182378772).
+Landing en React + Vite para conjuntos que quieren usar Conjuno. No hay registro abierto. El CTA **Agenda una demo** abre un correo a ventas@conjuno.com. Esa dirección se define en `src/content.js`; la de soporte, en `src/legal/datos-empresa.js`.
 
 Este repositorio no publica ni despliega la página.
 

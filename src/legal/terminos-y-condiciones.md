@@ -6,7 +6,7 @@ Estos términos explican las reglas para usar la app de Conjuno. Léelos antes d
 
 ## 1. Quiénes somos
 
-Conjuno es operado por [POR COMPLETAR: razón social], NIT [POR COMPLETAR: NIT], con domicilio en [POR COMPLETAR: domicilio y dirección de notificación]. Puedes escribirnos por WhatsApp o llamarnos al [POR COMPLETAR: teléfono de atención].
+Conjuno es operado por [POR COMPLETAR: razón social], NIT [POR COMPLETAR: NIT], con domicilio en [POR COMPLETAR: domicilio y dirección de notificación]. Puedes escribirnos a [POR COMPLETAR: correo de contacto] o llamarnos al [POR COMPLETAR: teléfono de atención].
 
 ## 2. Qué es Conjuno
 
@@ -98,7 +98,7 @@ La app, la marca y el diseño de Conjuno están protegidos por la ley. Estos té
 
 **Suspensión:** Conjuno puede suspender una cuenta solo para proteger la seguridad, por un incumplimiento grave de estos términos o por orden de una autoridad. **No la suspende por deudas.** Antes de suspenderla te explicaremos el motivo y podrás responder. Solo si hay un riesgo urgente de seguridad podremos actuar primero y explicártelo después.
 
-Puedes dejar de usar la app cuando quieras. Para pedir el cierre de tu cuenta, escríbenos por WhatsApp al [POR COMPLETAR: teléfono de atención].
+Puedes dejar de usar la app cuando quieras. Para pedir el cierre de tu cuenta, escríbenos a [POR COMPLETAR: correo de contacto].
 
 ## 11. Funcionamiento y responsabilidad
 
@@ -125,9 +125,9 @@ Los conflictos sobre cuotas, convivencia o decisiones del conjunto se presentan 
 
 ## 14. Contacto
 
-- **Soporte y reclamos sobre la app:** WhatsApp [POR COMPLETAR: teléfono de atención]
-- **Datos personales:** WhatsApp [POR COMPLETAR: teléfono de atención]
+- **Soporte y reclamos sobre la app:** [POR COMPLETAR: correo de contacto]
+- **Datos personales:** [POR COMPLETAR: correo de datos personales]
 - **Cobros, visitas, reservas y convivencia:** la administración de tu conjunto
-- **Demostraciones para conjuntos:** WhatsApp +57 318 237 8772
+- **Demostraciones para conjuntos:** [POR COMPLETAR: correo de ventas]
 
 Consulta también la [Política de privacidad](/privacy) y la [Política de devoluciones](/refunds).
