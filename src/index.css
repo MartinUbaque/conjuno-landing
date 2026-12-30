@@ -755,6 +755,46 @@ section.alt .ui-card { background: var(--base); }
 }
 .auth-back a:hover { color: var(--brand-dark); }
 
+.legal-page { padding: 64px 0 88px; }
+.legal {
+  max-width: 720px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 28px;
+  overflow-wrap: break-word;
+}
+.legal h1 {
+  margin: 0 0 20px;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.02em;
+}
+.legal h2 { margin: 48px 0 12px; font-size: 24px; line-height: 32px; }
+.legal h3 { margin: 32px 0 8px; font-size: 19px; line-height: 26px; }
+.legal p { margin: 0 0 16px; }
+.legal ul,
+.legal ol { margin: 0 0 16px; padding-left: 24px; }
+.legal li { margin-bottom: 8px; }
+.legal a { color: var(--brand); font-weight: 500; }
+.legal a:hover { color: var(--brand-dark); }
+.legal-table {
+  margin: 0 0 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  overflow-x: auto;
+}
+.legal-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 22px;
+}
+.legal-table th,
+.legal-table td { padding: 12px 16px; text-align: left; vertical-align: top; }
+.legal-table th { background: var(--tint); color: var(--brand-dark); }
+.legal-table td { border-top: 1px solid var(--border); }
+
 footer.site {
   background: var(--card);
   border-top: 1px solid var(--border);
@@ -781,6 +821,21 @@ footer.site {
   text-decoration: none;
 }
 .foot-grid a:hover { color: var(--brand); }
+.foot-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.foot-legal a {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 20px;
+  text-decoration: none;
+}
+.foot-legal a:hover { color: var(--brand); }
 
 @media (max-width: 899px) {
   :root { --wrap: calc(100% - 32px); }
@@ -850,6 +905,13 @@ footer.site {
   .auth-page { padding: 40px 0 56px; min-height: 0; }
   .auth-page h1.display { font-size: 28px; line-height: 34px; }
   .auth-card { padding: 20px; }
+  .legal-page { padding: 40px 0 56px; }
+  .legal { font-size: 16px; line-height: 26px; }
+  .legal h1 { font-size: 28px; line-height: 34px; }
+  .legal h2 { margin-top: 36px; font-size: 21px; line-height: 28px; }
+  .legal-table table { font-size: 14px; line-height: 20px; }
+  .legal-table th,
+  .legal-table td { padding: 10px 12px; }
   .how-ui,
   .ui-card { min-height: 460px; padding-top: 24px; }
   .how-ui .phone,

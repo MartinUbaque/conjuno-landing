@@ -1,5 +1,8 @@
 export const WHATSAPP = "https://wa.me/573182378772";
 
+export const SITE_DESCRIPTION =
+  "Conjuno reúne la administración y el día a día de tu conjunto. Agenda una demo. El alta del conjunto la hace Conjuno.";
+
 export const modules = [
   {
     id: "pqrs",
