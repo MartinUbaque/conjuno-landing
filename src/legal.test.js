@@ -92,6 +92,7 @@ describe("textos legales", () => {
     for (const page of pages) {
       assert.ok(page.html.includes(datosPrueba.fechaVigencia));
       assert.ok(page.html.includes(datosPrueba.razonSocial));
+      assert.ok(page.html.includes(datosPrueba.nit));
     }
     const privacy = fillLegalText(
       readLegalSource("politica-de-privacidad.md"),

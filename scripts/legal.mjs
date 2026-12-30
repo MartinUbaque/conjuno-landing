@@ -19,6 +19,7 @@ const legalDir = join(
 const marcadores = [
   { dato: "fechaVigencia", etiquetas: ["fecha"] },
   { dato: "razonSocial", etiquetas: ["razón social"] },
+  { dato: "nit", etiquetas: ["NIT"] },
   {
     dato: "domicilio",
     etiquetas: [

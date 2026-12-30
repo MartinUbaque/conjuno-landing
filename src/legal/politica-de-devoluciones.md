@@ -92,6 +92,6 @@ Esta política no limita los derechos que te da la ley. Si no estás de acuerdo 
 
 - **Por el cobro o la devolución:** la administración de tu conjunto.
 - **Por una falla de la app:** WhatsApp [POR COMPLETAR: teléfono de atención].
-- **Empresa:** [POR COMPLETAR: razón social], [POR COMPLETAR: domicilio].
+- **Empresa:** [POR COMPLETAR: razón social], NIT [POR COMPLETAR: NIT], [POR COMPLETAR: domicilio].
 
 Consulta también los [Términos y condiciones](/terms) y la [Política de privacidad](/privacy).

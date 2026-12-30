@@ -4,7 +4,8 @@
 export const datosEmpresa = {
   // Fecha desde la que rigen los tres documentos.
   fechaVigencia: "30 de diciembre de 2026",
-  razonSocial: "Universa Business Software S.A.S.",
+  razonSocial: "Universal Business Software S.A.S.",
+  nit: "901.884.206-1",
   domicilio: "Bogotá, Colombia",
   // También es el WhatsApp de contacto y de datos personales.
   telefonoAtencion: "+57 318 237 8772",

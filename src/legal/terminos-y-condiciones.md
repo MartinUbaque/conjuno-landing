@@ -6,7 +6,7 @@ Estos términos explican las reglas para usar la app de Conjuno. Léelos antes d
 
 ## 1. Quiénes somos
 
-Conjuno es operado por [POR COMPLETAR: razón social], con domicilio en [POR COMPLETAR: domicilio y dirección de notificación]. Puedes escribirnos por WhatsApp o llamarnos al [POR COMPLETAR: teléfono de atención].
+Conjuno es operado por [POR COMPLETAR: razón social], NIT [POR COMPLETAR: NIT], con domicilio en [POR COMPLETAR: domicilio y dirección de notificación]. Puedes escribirnos por WhatsApp o llamarnos al [POR COMPLETAR: teléfono de atención].
 
 ## 2. Qué es Conjuno
 

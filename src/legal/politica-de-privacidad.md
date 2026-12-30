@@ -13,6 +13,7 @@ Esta política explica qué datos personales se usan en Conjuno, para qué, qui�
 **Datos de Conjuno**
 
 - Razón social: [POR COMPLETAR: razón social]
+- NIT: [POR COMPLETAR: NIT]
 - Domicilio: [POR COMPLETAR: domicilio y dirección]
 - Teléfono: [POR COMPLETAR: teléfono de atención]
 - Canal para datos personales: WhatsApp [POR COMPLETAR: teléfono de atención]
