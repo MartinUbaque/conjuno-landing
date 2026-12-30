@@ -2,9 +2,12 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import SiteFooter from "./components/SiteFooter.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
+import { SITE_DESCRIPTION } from "./content.js";
+import { legalPageFor, legalPages } from "./legal/pages.js";
 import Abrir from "./pages/Abrir.jsx";
 import Funcionalidades from "./pages/Funcionalidades.jsx";
 import Home from "./pages/Home.jsx";
+import Legal from "./pages/Legal.jsx";
 import PasswordReset from "./pages/PasswordReset.jsx";
 
 function ScrollManager() {
@@ -29,13 +32,17 @@ function TitleManager() {
   const location = useLocation();
 
   useEffect(() => {
+    const legal = legalPageFor(location.pathname);
     document.title = location.pathname.startsWith("/funcionalidades")
       ? "Funcionalidades · Conjuno"
       : location.pathname.startsWith("/password/reset")
         ? "Restablecer contraseña · Conjuno"
         : location.pathname === "/abrir" || location.pathname === "/abrir/"
           ? "Abrir Conjuno"
-          : "Conjuno · para conjuntos residenciales";
+          : (legal?.title ?? "Conjuno · para conjuntos residenciales");
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute("content", legal?.description ?? SITE_DESCRIPTION);
   }, [location.pathname]);
 
   return null;
@@ -60,6 +67,11 @@ export default function App() {
         <Route path="/abrir" element={<Abrir />} />
         <Route path="/abrir/" element={<Abrir />} />
         <Route path="/abrir.html" element={<Abrir />} />
+        {legalPages.flatMap(({ path }) =>
+          [path, `${path}/`, `${path}.html`].map((route) => (
+            <Route key={route} path={route} element={<Legal path={path} />} />
+          )),
+        )}
         <Route path="*" element={<Home />} />
       </Routes>
       <SiteFooter />

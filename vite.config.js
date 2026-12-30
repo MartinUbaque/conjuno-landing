@@ -1,11 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import { legalPlugin, PREVIEW_MODE } from "./scripts/legal.mjs";
 
-export default defineConfig({
-  plugins: [react()],
+export default defineConfig(({ mode }) => ({
+  plugins: [legalPlugin(), react()],
   base: "/",
   build: {
-    outDir: "dist",
+    outDir: mode === PREVIEW_MODE ? "dist-preview" : "dist",
     emptyOutDir: true,
   },
   server: {
@@ -16,4 +17,4 @@ export default defineConfig({
     port: 4173,
     strictPort: true,
   },
-});
+}));

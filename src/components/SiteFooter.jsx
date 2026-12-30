@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { modules, WHATSAPP } from "../content.js";
+import { legalPages } from "../legal/pages.js";
 
 export default function SiteFooter() {
   return (
@@ -39,6 +40,13 @@ export default function SiteFooter() {
           <p>WhatsApp +57 318 237 8772</p>
         </div>
       </div>
+      <nav className="wrap foot-legal" aria-label="Legal">
+        {legalPages.map((page) => (
+          <Link key={page.path} to={page.path}>
+            {page.label}
+          </Link>
+        ))}
+      </nav>
     </footer>
   );
 }

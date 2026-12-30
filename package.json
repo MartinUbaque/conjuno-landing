@@ -7,8 +7,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/spa-fallback.mjs",
+    "build:preview": "vite build --mode legal-preview && node scripts/spa-fallback.mjs --legal-preview",
     "preview": "vite preview",
-    "test": "node --test src/api/passwordReset.test.js src/appLinks.test.js"
+    "preview:legal": "vite preview --mode legal-preview",
+    "test": "node --test src/api/passwordReset.test.js src/appLinks.test.js src/legal.test.js"
   },
   "dependencies": {
     "motion": "^15.0.3",
@@ -18,6 +20,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.4.0",
+    "marked": "^18.4.5",
     "vite": "^8.4.5"
   }
 }
